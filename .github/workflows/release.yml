@@ -143,7 +143,7 @@ jobs:
       - name: Render Homebrew formula
         run: packaging/homebrew/render-formula.sh "$GITHUB_REF_NAME" dist/SHA256SUMS > dist/deaddrop.rb
 
-      - uses: softprops/action-gh-release@v3.0.4
+      - uses: softprops/action-gh-release@v3.0.5
         with:
           files: dist/*
           body_path: release-notes.md
